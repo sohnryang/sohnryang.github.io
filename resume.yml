@@ -20,6 +20,7 @@ sections:
           - PLUS (POSTECH Laboratory for UNIX Security): Hacking Club.
           - MARCUS: Math & Academic Presentation Club.
         range: Feb 2022 - Ongoing
+        highlight: true
         links:
           - name: Course Reviews
             url: https://github.com/sohnryang/survival-at-postech
@@ -35,6 +36,7 @@ sections:
           - LLVM auto-vectorization for scalable vector architectures. (RISC-V V extension, ARM SVE)
           - Enhancements for LLVM loop vectorization. (up to ~15x speedups in synthetic benchmarks)
         range: Sep 2024 - Apr 2025
+        highlight: true
         links: []
       - title: Theori
         subtitle: ChainLight WARD (Web3 Automated Risk Detection) Intern Researcher
@@ -49,6 +51,7 @@ sections:
           - Simplified memory model of Ethereum Virtual Machine.
           - Vulnerability detection of smart contracts using data-flow analysis.
         range: Jan 2024 - Jul 2024
+        highlight: true
         links: []
       - title: PoApper Inc.
         subtitle: Part-time Backend Engineer
@@ -63,6 +66,7 @@ sections:
           - Server infrastructure based on message queue for competitive gameplay.
           - Isolated per-agent environment for multiplayer games.
         range: Jan 2022 - Mar 2023
+        highlight: true
         links: []
   - name: Awards and Honors
     items:
@@ -77,6 +81,7 @@ sections:
         description: |
           A challenge focusing on computation graph optimization.
         range: May 2026
+        highlight: true
         links:
           - name: GitHub
             url: https://github.com/sohnryang/mlsys2026-graph-scheduling
@@ -90,18 +95,21 @@ sections:
         subtitle: Endorsed by the university in the 3rd year.
         description: ""
         range: May 2024
+        highlight: true
         links: []
       - title: POSTECH CSE Global Leadership Program 2024 Spring
         subtitle: Selected as one of the top 6 junior students.
         description: |
           A scholarship program for high-performing POSTECH CSE students.
         range: Mar 2024
+        highlight: true
         links: []
       - title: POSTECH CSE Global Leadership Program 2023 Fall
         subtitle: Selected as one of the top 14 sophomore students.
         description: |
           A scholarship program for high-performing POSTECH CSE students.
         range: Sep 2023
+        highlight: true
         links: []
       - title: Crypto Contest 2022
         subtitle: 2nd Prize
@@ -136,16 +144,19 @@ sections:
         subtitle: Issued by HRD Korea.
         description: ""
         range: Dec 2025
+        highlight: true
         links: []
       - title: Craftsman Information Processing
         subtitle: Issued by HRD Korea.
         description: ""
         range: Apr 2024
+        highlight: true
         links: []
       - title: TOEFL
         subtitle: Scored 109 / 120. Issued by ETS.
         description: ""
         range: Jul 2023
+        highlight: true
         links: []
   - name: Personal Projects
     items:
@@ -162,6 +173,7 @@ sections:
           - Basic optimizations such as KV caching and async memory copy.
           - Optimized for single-batch inference by utilizing [FastGEMV](https://github.com/wangsiping97/FastGEMV) kernel.
         range: Oct 2025 - Jan 2026
+        highlight: true
         links:
           - name: GitHub
             url: https://github.com/sohnryang/qwen2-from-scratch
@@ -178,6 +190,7 @@ sections:
           - Simulation for hypothetical portal materials.
           - Utilization of modern technology stack, such as Vulkan and dynamic rendering.
         range: May 2024 - Jun 2024
+        highlight: true
         links:
           - name: GitHub
             url: https://github.com/sohnryang/csed451-term-project
@@ -221,6 +234,7 @@ sections:
 
           - Modularity, unit testing, documentation, etc.
         range: Dec 2022
+        highlight: true
         links:
           - name: GitHub
             url: https://github.com/sohnryang/stapl
