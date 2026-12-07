@@ -7,9 +7,9 @@
 {% block content %}
     {% for section in resume.sections %}
         <section class="section">
-            {% set_global show_toggle = section.items | length > 3 %}
+            {% set_global show_toggle = false %}
             {% for item in section.items %}
-                {% if item.description %}
+                {% if not item.highlight or item.description %}
                     {% set_global show_toggle = true %}
                 {% endif %}
             {% endfor %}
@@ -20,7 +20,7 @@
                 {% endif %}
             </div>
             {% for item in section.items %}
-                <div class="item{% if loop.index0 >= 3 %} item--extra{% endif %}">
+                <div class="item{% if not item.highlight %} item--extra{% endif %}">
                     <h3 class="item__title">{{ item.title }}</h3>
                     <sup class="item__range">{{ item.range }}</sup>
                     <div class="item__meta">

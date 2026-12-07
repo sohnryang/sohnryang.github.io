@@ -35,6 +35,7 @@ sections:
         subtitle: Acme Corp
         description: Wrote a lot of Rust.
         range: Apr 2025 - Jan 2027
+        highlight: true
         links:
           - name: Project
             url: https://example.com
@@ -84,6 +85,7 @@ sections:
                             name: "Project".to_string(),
                             url: "https://example.com".to_string(),
                         }],
+                        highlight: true,
                     },
                     CareerItem {
                         title: "Student".to_string(),
@@ -94,6 +96,7 @@ sections:
                             month: Month::July,
                         }),
                         links: vec![],
+                        highlight: false,
                     },
                     CareerItem {
                         title: "Intern".to_string(),
@@ -104,6 +107,7 @@ sections:
                             month: Month::August,
                         }),
                         links: vec![],
+                        highlight: false,
                     },
                 ],
             }],

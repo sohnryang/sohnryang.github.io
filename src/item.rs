@@ -191,4 +191,8 @@ pub struct CareerItem {
     pub description: String,
     pub range: CareerRange,
     pub links: Vec<Link>,
+    /// Whether the item is shown by default. Non-highlighted items are only
+    /// shown when the section is expanded.
+    #[serde(default)]
+    pub highlight: bool,
 }
